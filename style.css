@@ -20,9 +20,10 @@ html { scroll-behavior: smooth; }
 body {
     font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
     color: var(--text);
-    background-color: #ffffff;
-    background-image: linear-gradient(180deg, #001428 0%, #0060e0 40%, #d0e8ff 70%, #ffffff 88%);
-    background-size: 100% 1800px;
+    /* Safari tints its toolbar from this colour, so it matches the top of the gradient */
+    background-color: #001428;
+    /* No background-size: the final white stop fills the rest of the page */
+    background-image: linear-gradient(180deg, #001428 0, #0060e0 720px, #d0e8ff 1260px, #ffffff 1584px);
     background-repeat: no-repeat;
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
