@@ -2,7 +2,11 @@ explainer-list {
     display: block;
 }
 
+explainer-list[variant="negative"] .section ul li { padding-left: 25px; }
+
 explainer-list[variant="negative"] .section ul li::before {
     content: '✗';
+    position: absolute;
+    left: 0;
     color: var(--red);
 }

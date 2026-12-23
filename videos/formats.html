@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#001428" />
+    <meta name="description" content="Raza Videos supports MP4, M4V and MOV files. MKV and AVI are not supported." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Raza Videos" />
+    <meta property="og:url" content="https://razasoftware.eu/videos/formats.html" />
+    <link rel="canonical" href="https://razasoftware.eu/videos/formats.html" />
+    <meta property="og:title" content="Supported Video Formats: MP4, M4V, MOV — Raza Videos" />
+    <meta property="og:description" content="Raza Videos supports MP4, M4V and MOV files. MKV and AVI are not supported." />
+    <meta property="og:image" content="https://razasoftware.eu/assets/videos/icon_web.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Supported Video Formats: MP4, M4V, MOV — Raza Videos" />
+    <meta name="twitter:description" content="Raza Videos supports MP4, M4V and MOV files. MKV and AVI are not supported." />
+    <meta name="twitter:image" content="https://razasoftware.eu/assets/videos/icon_web.png" />
+
+    <title>Supported Video Formats: MP4, M4V, MOV — Raza Videos</title>
+
+    <link rel="icon" type="image/png" href="/assets/videos/icon_web.png" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/components/nav.css" />
+    <link rel="stylesheet" href="/components/footer.css" />
+    <link rel="stylesheet" href="/components/hero-section.css" />
+    <link rel="stylesheet" href="/components/link-card.css" />
+    <link rel="stylesheet" href="/components/info-card.css" />
+    <link rel="stylesheet" href="/components/info-card-grid.css" />
+    <link rel="stylesheet" href="/components/callout-box.css" />
+
+    <script src="/components/nav.js" defer></script>
+    <script src="/components/footer.js" defer></script>
+    <script src="/components/hero-section.js" defer></script>
+    <script src="/components/link-card.js" defer></script>
+    <script src="/components/info-card.js" defer></script>
+    <script src="/components/info-card-grid.js" defer></script>
+    <script src="/components/callout-box.js" defer></script>
+  </head>
+  <body>
+    <raza-nav></raza-nav>
+
+    <hero-section
+      eyebrow="Supported formats"
+      heading="MP4, M4V and MOV."
+      description="The formats Apple devices play natively, streamed exactly as they sit on your Mac."
+    ></hero-section>
+
+    <div class="content">
+      <div class="content-body">
+        <div class="section">
+          <h2>Video</h2>
+          <p class="desc">The container is what gets a file into the library.</p>
+          <info-card-grid columns="2" class="featured label-mono">
+            <info-card variant="blue" label=".mp4 · .m4v" heading="MP4 / M4V" description="What most phones, cameras and exports produce."></info-card>
+            <info-card variant="blue" label=".mov · .qt" heading="QuickTime" description="Apple's own container, used by iPhone recordings and Mac editing apps."></info-card>
+          </info-card-grid>
+
+          <callout-box heading="What about MKV or AVI?" style="margin-top: 20px">
+            <p>Not supported. They are not imported. Raza Videos plays files as they are, using Apple's own frameworks, and converts nothing.</p>
+          </callout-box>
+        </div>
+
+        <div class="other-links">
+          <link-card href="/videos/index.html" label="Raza Videos" heading="Overview" description="Back to the Raza Videos page"></link-card>
+          <link-card href="/videos/editing.html" label="Editing" heading="Video details" description="What gets written back into your files"></link-card>
+        </div>
+      </div>
+    </div>
+
+    <raza-footer></raza-footer>
+  </body>
+</html>

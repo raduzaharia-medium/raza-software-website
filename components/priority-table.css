@@ -53,3 +53,6 @@
     .priority-table th,
     .priority-table td { min-width: 120px; }
 }
+
+/* A table scrolls inside itself, so its section may be narrower than the table. */
+.section:has(> .priority-table) { min-width: 0; }

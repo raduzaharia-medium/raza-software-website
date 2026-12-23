@@ -115,3 +115,15 @@ info-card-grid.tile .card-filler {
 info-card-grid.tile .card-icon { font-size: 28px; margin-bottom: 16px; }
 info-card-grid.tile .card-heading { font-size: 18px; font-weight: 600; letter-spacing: -0.01em; margin-bottom: 8px; }
 info-card-grid.tile .card-body { font-size: 14px; }
+
+/* Seven tiles leave two cells over in three columns, one in two columns and none in one.
+   The widths are where 300px columns with 1px gaps stop fitting. */
+info-card-grid.tile.seven { container-type: inline-size; }
+
+@container (max-width: 903px) {
+    info-card-grid.seven .card-filler + .card-filler { display: none; }
+}
+
+@container (max-width: 602px) {
+    info-card-grid.seven .card-filler { display: none; }
+}

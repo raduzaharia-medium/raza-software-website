@@ -6,23 +6,23 @@
     <meta name="theme-color" content="#001428" />
     <meta
       name="description"
-      content="Raza Photos and Raza Songs show the photos and music already on your Mac on every iPhone and iPad at home. No cloud, no account, no subscription, nothing to host."
+      content="Raza Photos, Raza Songs and, coming soon, Raza Videos bring the library already on your Mac to every iPhone and iPad at home. No cloud, no account, no subscription."
     />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Raza Software" />
     <meta property="og:url" content="https://razasoftware.eu/" />
     <link rel="canonical" href="https://razasoftware.eu/" />
-    <meta property="og:title" content="Raza Software — Your Mac's Photos and Music on Every iPhone and iPad at Home" />
+    <meta property="og:title" content="Raza Software — Your Mac's Photos, Music and Videos on Every iPhone and iPad at Home" />
     <meta
       property="og:description"
-      content="Raza Photos and Raza Songs show the photos and music already on your Mac on every iPhone and iPad at home. No cloud, no account, no subscription, nothing to host."
+      content="Raza Photos, Raza Songs and, coming soon, Raza Videos bring the library already on your Mac to every iPhone and iPad at home. No cloud, no account, no subscription."
     />
     <meta property="og:image" content="https://razasoftware.eu/assets/photos/all-devices.webp" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Raza Software — Your Mac's Photos and Music on Every iPhone and iPad at Home" />
+    <meta name="twitter:title" content="Raza Software — Your Mac's Photos, Music and Videos on Every iPhone and iPad at Home" />
     <meta
       name="twitter:description"
-      content="Raza Photos and Raza Songs show the photos and music already on your Mac on every iPhone and iPad at home. No cloud, no account, no subscription, nothing to host."
+      content="Raza Photos, Raza Songs and, coming soon, Raza Videos bring the library already on your Mac to every iPhone and iPad at home. No cloud, no account, no subscription."
     />
     <meta name="twitter:image" content="https://razasoftware.eu/assets/photos/all-devices.webp" />
 
@@ -68,12 +68,23 @@
         "@id": "https://razasoftware.eu/#organization"
       },
       "description": "Turns the music folders on your Mac into a library every iPhone and iPad in your house can play. No cloud, no account, no subscription. Native Swift with gapless audio, AirPlay and lock screen controls. Edits from your phone write back into the original audio tags."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Raza Videos",
+      "url": "https://razasoftware.eu/videos/index.html",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "macOS 26, iOS 26, iPadOS 26",
+      "publisher": {
+        "@id": "https://razasoftware.eu/#organization"
+      },
+      "description": "Coming soon. Turns the video folders on your Mac into a library every iPhone and iPad in your house can watch. No cloud, no account, no subscription."
     }
   ]
 }
     </script>
 
-    <title>Raza Software — Your Mac's Photos and Music on Every iPhone and iPad at Home</title>
+    <title>Raza Software — Your Mac's Photos, Music and Videos on Every iPhone and iPad at Home</title>
 
     <link rel="icon" type="image/svg+xml" href="/assets/icon_web.svg" />
     <link rel="stylesheet" href="/style.css" />
@@ -90,11 +101,11 @@
     <script src="/components/link-card.js" defer></script>
   </head>
   <body>
-    <raza-nav app="hub"></raza-nav>
+    <raza-nav></raza-nav>
 
     <hero-section
       eyebrow="Raza Software"
-      heading="Your photos and music, on every Apple device at home. No server to run. No account. No subscription."
+      heading="Your photos, music and videos, on every Apple device at home. No server to run. No account. No subscription."
       description="We built the best way to do this. The usual ways make you run a server, make an account or pay a monthly fee to see files you already own. This doesn't. Download it and prove us wrong."
     ></hero-section>
 
@@ -106,7 +117,7 @@
 
     <div class="content" style="padding-top: 0">
       <div class="content-body">
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-top: 48px">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin: 48px calc(50% - min(500px, 50vw - 24px)) 0">
           <div style="background: var(--bg); border-radius: var(--radius); border: 1px solid var(--border); padding: 40px 36px; display: flex; flex-direction: column">
             <img src="/assets/photos/icon_web.png" alt="Raza Photos app icon" style="width: 56px; height: 56px; border-radius: 14px; margin-bottom: 20px" />
             <h2 style="font-size: 24px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 10px">Raza Photos</h2>
@@ -132,6 +143,18 @@
             </div>
             <p style="font-size: 12px; color: var(--text-secondary); margin-top: 14px">Requires macOS 26 and iOS 26 or later.</p>
           </div>
+
+          <div style="background: var(--bg); border-radius: var(--radius); border: 1px solid var(--border); padding: 40px 36px; display: flex; flex-direction: column">
+            <img src="/assets/videos/icon_web.png" alt="Raza Videos app icon" style="width: 56px; height: 56px; border-radius: 14px; margin-bottom: 20px" />
+            <h2 style="font-size: 24px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 10px">Raza Videos</h2>
+            <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.65; margin-bottom: 28px; flex-grow: 1">
+              Films, shows and home videos from your Mac's folders, ready to watch on any iPhone or iPad at home. No cloud, no server to run, nothing to set up.
+            </p>
+            <div style="display: flex; gap: 12px; flex-wrap: wrap">
+              <a href="/videos/index.html" class="btn btn-primary">See Raza Videos</a>
+            </div>
+            <p style="font-size: 12px; color: var(--text-secondary); margin-top: 14px">Coming soon.</p>
+          </div>
         </div>
 
         <div style="max-width: 720px; margin: 72px auto 0">
@@ -140,14 +163,14 @@
             You install it, and then the catch shows up. An account first. A plan to unlock the part you actually wanted. A server to babysit. A settings screen for everything. Somewhere in the fine print, a tracker. Every time, it felt like being lured somewhere and then having the rug pulled out from under me. Software used to do what it said: you installed it, it ran, and it asked you for nothing.
           </p>
           <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.7">
-            Raza Photos and Raza Songs go back to that deal: one job, done on your own hardware. They are native Mac, iPhone and iPad apps. Not Electron. Not a web page in a wrapper. They behave like the ones Apple ships: the same split views, toolbars, menus, keyboard shortcuts and animations, because they're built from the same frameworks. You pick your folders and open the app on your phone. Nothing to sign up for, nothing held back, nothing hiding behind a screen of settings. No trick.
+            Our apps go back to that deal: one job, done on your own hardware. They are native Mac, iPhone and iPad apps. Not Electron. Not a web page in a wrapper. They behave like the ones Apple ships: the same split views, toolbars, menus, keyboard shortcuts and animations, because they're built from the same frameworks. You pick your folders and open the app on your phone. Nothing to sign up for, nothing held back, nothing hiding behind a screen of settings. No trick.
           </p>
         </div>
 
         <div style="max-width: 720px; margin: 72px auto 0">
           <h2 style="font-size: 28px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 20px">Your phone shows your library. It doesn't keep it.</h2>
           <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.7; margin-bottom: 28px">
-            Sync and iCloud's Download Originals put a copy of your library on every device. A library bigger than your phone fills it. Raza Photos and Raza Songs stream from your Mac as you browse or play. A library of a hundred gigabytes stays on your Mac, or on an external drive you plug into it. It never becomes a hundred gigabytes on your phone.
+            Sync and iCloud's Download Originals put a copy of your library on every device. A library bigger than your phone fills it. Our apps stream from your Mac as you browse or play. A library of a hundred gigabytes stays on your Mac, or on an external drive you plug into it. It never becomes a hundred gigabytes on your phone.
             <a href="/finder-sync-vs-streaming.html" style="color: var(--blue); text-decoration: none; font-weight: 500">How sync, iCloud and streaming differ →</a>
           </p>
           <div style="background: var(--bg); border-radius: var(--radius); border: 1px solid var(--border); padding: 28px 26px" role="img" aria-label="Illustration: a phone holding a full copy of a large library has almost no free storage. The same phone with Raza has most of its storage free.">
@@ -174,7 +197,7 @@
         <div style="max-width: 720px; margin: 56px auto 0">
           <h2 style="font-size: 28px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 20px">Open the app. Your library is there.</h2>
           <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.7; margin-bottom: 18px">
-            Your Mac already has your photos and music. Raza Photos and Raza Songs announce those folders on your home Wi-Fi, and your iPhone and iPad find them on their own. No address to type. No sign-in. Nothing to configure on the phone. Your files never move, and your library never lands on your phone.
+            Your Mac already has your photos, music and videos. Our apps announce those folders on your home Wi-Fi, and your iPhone and iPad find them on their own. No address to type. No sign-in. Nothing to configure on the phone. Your files never move, and your library never lands on your phone.
             <a href="/getting-started.html" style="color: var(--blue); text-decoration: none; font-weight: 500">Getting started →</a>
           </p>
           <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.7">
@@ -217,9 +240,9 @@
         </div>
 
         <div style="max-width: 720px; margin: 72px auto 0">
-          <h2 style="font-size: 28px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 20px">Two apps, each built for what it holds.</h2>
+          <h2 style="font-size: 28px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 20px">Three apps, each built for what it holds.</h2>
           <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.7; margin-bottom: 18px">
-            Both are native Swift apps, with no Electron and no web views inside: HDR, Live Photos, on-device face recognition, gapless audio, AirPlay. Edit metadata from your phone. Send photos from your iPhone to your Mac. Put a memory on your Home Screen. Merge several Macs into one library. Reach it away from home through optional, encrypted, invite-only Tailscale. The conveniences of a cloud service, without the cloud, the account or the monthly bill.
+            All are native Swift apps, with no Electron and no web views inside: HDR, Live Photos, on-device face recognition, gapless audio, AirPlay. Edit metadata from your phone. Send photos from your iPhone to your Mac. Put a memory on your Home Screen. Merge several Macs into one library. Reach it away from home through optional, encrypted, invite-only Tailscale. The conveniences of a cloud service, without the cloud, the account or the monthly bill.
           </p>
           <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.7">
             Your library only ever goes to your own devices. Never to our servers, because we don't have any. No telemetry. Nothing exposed to the internet by default. Don't believe it? Check it yourself.
@@ -230,7 +253,7 @@
         <div style="max-width: 720px; margin: 56px auto 0">
           <h2 style="font-size: 28px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 20px">For the family at the dinner table, not the sysadmin.</h2>
           <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.7; margin-bottom: 18px">
-            Raza Photos and Raza Songs are for the household that wants its photos and music on every device in the house and doesn't want that to become a hobby. Mac, iPhone and iPad only. Not open source. No Linux, no Windows.
+            Our apps are for the household that wants its photos, music and videos on every device in the house and doesn't want that to become a hobby. Mac, iPhone and iPad only. Not open source. No Linux, no Windows.
           </p>
           <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.7; margin-bottom: 28px">
             If you enjoy running your own stack, containers and config files included, there are projects built for that. This isn't one of them.
@@ -256,7 +279,7 @@
         </div>
 
         <div style="text-align: center; margin-top: 56px; font-size: 14px; color: var(--text-secondary)">
-          Both apps share the same principles.
+          All our apps share the same principles.
           <a href="/local-first.html" style="color: var(--blue); text-decoration: none; font-weight: 500">Why local-first matters →</a>
         </div>
       </div>

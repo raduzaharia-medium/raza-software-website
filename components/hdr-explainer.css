@@ -92,13 +92,12 @@ concept-pair.hdr-formats .card-body {
 /* ── Responsive ── */
 @media (max-width: 768px) {
     hdr-explainer {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 
+    /* The layers stay stacked: side by side they are wider than a phone. */
     .hdr-explainer-diagram {
-        grid-auto-flow: column;
+        justify-items: center;
         min-width: unset;
     }
-
-    .hdr-layer { min-width: 120px; }
 }

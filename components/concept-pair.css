@@ -28,14 +28,15 @@ concept-pair .compare-list {
 concept-pair .compare-list li {
     font-size: 14px;
     color: var(--text-secondary);
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 9px;
-    align-items: start;
+    display: block;
+    position: relative;
+    padding-left: 27px;
     line-height: 1.5;
 }
 
 concept-pair .compare-list li .dot {
+    position: absolute;
+    left: 0;
     width: 18px;
     height: 18px;
     border-radius: 50%;

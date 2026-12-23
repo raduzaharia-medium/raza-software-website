@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#001428" />
+    <meta name="description" content="Watch the videos on your Mac on any iPhone or iPad at home. No cloud, no account, no subscription, no server to run. Coming soon." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Raza Videos" />
+    <meta property="og:url" content="https://razasoftware.eu/videos/index.html" />
+    <link rel="canonical" href="https://razasoftware.eu/videos/index.html" />
+    <meta property="og:title" content="Raza Videos — Watch Your Mac's Videos on iPhone &amp; iPad" />
+    <meta property="og:description" content="Watch the videos on your Mac on any iPhone or iPad at home. No cloud, no account, no subscription, no server to run. Coming soon." />
+    <meta property="og:image" content="https://razasoftware.eu/assets/videos/all-devices.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Raza Videos — Watch Your Mac's Videos on iPhone &amp; iPad" />
+    <meta name="twitter:description" content="Watch the videos on your Mac on any iPhone or iPad at home. No cloud, no account, no subscription, no server to run. Coming soon." />
+    <meta name="twitter:image" content="https://razasoftware.eu/assets/videos/all-devices.webp" />
+
+    <title>Raza Videos — Watch Your Mac's Videos on iPhone &amp; iPad</title>
+
+    <link rel="icon" type="image/png" href="/assets/videos/icon_web.png" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/components/nav.css" />
+    <link rel="stylesheet" href="/components/footer.css" />
+    <link rel="stylesheet" href="/components/platform-screenshot.css" />
+    <link rel="stylesheet" href="/components/hero-section.css" />
+    <link rel="stylesheet" href="/components/step-card.css" />
+    <link rel="stylesheet" href="/components/info-card.css" />
+    <link rel="stylesheet" href="/components/info-card-grid.css" />
+    <link rel="stylesheet" href="/components/link-card.css" />
+
+    <script src="/components/nav.js" defer></script>
+    <script src="/components/footer.js" defer></script>
+    <script src="/components/platform-screenshot.js" defer></script>
+    <script src="/components/hero-section.js" defer></script>
+    <script src="/components/step-card.js" defer></script>
+    <script src="/components/info-card.js" defer></script>
+    <script src="/components/info-card-grid.js" defer></script>
+    <script src="/components/link-card.js" defer></script>
+  </head>
+  <body>
+    <raza-nav></raza-nav>
+
+    <section class="hero">
+      <span class="hero-eyebrow">Coming soon &middot; For Mac, iPhone &amp; iPad</span>
+      <h1>
+        Your videos, on every Apple device at home.
+        <span>No cloud. No account. No subscription.</span>
+      </h1>
+      <p>
+        Import your video folders on your Mac. Open Raza Videos on any iPhone or iPad in the house. Your library is just there, with no server to run and nothing to sign up for.
+      </p>
+      <div class="hero-actions">
+        <a href="#features" class="btn btn-primary">See features</a>
+      </div>
+      <p style="font-size: 13px; opacity: 0.75; margin-top: 16px">
+        Requires macOS 26 and iOS 26 or later. <a href="/faq.html#requirements" style="color: inherit; text-decoration: underline">Why?</a>
+      </p>
+      <div style="max-width: 1000px; margin: 40px auto 0; text-align: center">
+        <platform-screenshot
+          mac="/assets/videos/mac-grid.webp"
+          ipad="/assets/videos/ipad-grid.webp"
+          iphone="/assets/videos/iphone-grid.webp"
+          alt="Raza Videos running on Mac, iPad, and iPhone"
+        ></platform-screenshot>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="section-inner">
+        <div class="section-label">How it works</div>
+        <h2 class="section-title">Three steps.<br />Then you're done.</h2>
+        <p class="section-sub">The same local-first approach as <a href="/photos/index.html" style="color: var(--blue); text-decoration: none; font-weight: 500">Raza Photos</a> and <a href="/music/index.html" style="color: var(--blue); text-decoration: none; font-weight: 500">Raza Songs</a>, built for films, shows and programs.</p>
+        <step-cards>
+          <step-card number="1" heading="Import on Mac">
+            <p>Point Raza Videos at your video folders. It builds the library and leaves every file where it is.</p>
+          </step-card>
+          <step-card number="2" heading="Your Mac announces it">
+            <p>The library is announced on your home network with Bonjour. No ports to open, no router settings. <a href="/discovery.html" style="color: var(--blue); text-decoration: none; font-weight: 500">How does discovery work? →</a></p>
+          </step-card>
+          <step-card number="3" heading="Open and watch">
+            <p>Open Raza Videos on your iPhone or iPad. The library is there, and it streams from your Mac.</p>
+          </step-card>
+        </step-cards>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="section-inner">
+        <div class="section-label">Features</div>
+        <h2 class="section-title">Your files.<br />Ready to watch.</h2>
+        <info-card-grid class="tile seven">
+          <info-card icon="▦" heading="Grid and list">
+            <p>Your whole library by cover or by row, in alphabetical order. <a href="/videos/browse.html" style="color: var(--blue); text-decoration: none; font-weight: 500">See how browsing works →</a></p>
+          </info-card>
+          <info-card icon="🗂" heading="Collections and seasons">
+            <p>Group a film series or a TV show under one tile, then group its episodes into seasons. <a href="/videos/collections.html" style="color: var(--blue); text-decoration: none; font-weight: 500">About collections →</a></p>
+          </info-card>
+          <info-card icon="🔎" heading="Filter and search">
+            <p>Narrow by type, release year or the year you added it, or search by title.</p>
+          </info-card>
+          <info-card icon="▶️" heading="A plain player">
+            <p>The picture, a seek bar, play and pause. <a href="/videos/playing.html" style="color: var(--blue); text-decoration: none; font-weight: 500">About playback →</a></p>
+          </info-card>
+          <info-card icon="✏️" heading="Fix details from your phone">
+            <p>Title, type, collection, season, episode and release year, written back into the file. <a href="/videos/editing.html" style="color: var(--blue); text-decoration: none; font-weight: 500">About editing →</a> <a href="/videos/metadata-read.html" style="color: var(--blue); text-decoration: none; font-weight: 500">What is read →</a> <a href="/videos/metadata-write.html" style="color: var(--blue); text-decoration: none; font-weight: 500">How saving works →</a></p>
+          </info-card>
+          <info-card icon="📦" heading="Your files, your format">
+            <p>MOV, MP4 and M4V, played as they are. <a href="/videos/formats.html" style="color: var(--blue); text-decoration: none; font-weight: 500">Supported formats →</a></p>
+          </info-card>
+          <info-card icon="🩺" heading="Library Health">
+            <p>Find missing files, identical copies and videos with no release year. <a href="/videos/library-health.html" style="color: var(--blue); text-decoration: none; font-weight: 500">See Library Health →</a></p>
+          </info-card>
+          <div class="card-filler"></div>
+          <div class="card-filler"></div>
+        </info-card-grid>
+      </div>
+    </section>
+
+    <section class="guides">
+      <div class="section-inner">
+        <div class="section-label">Guides</div>
+        <h2 class="section-title">A shelf of films on your Mac?</h2>
+        <p class="section-sub">Guides for turning them into a library you can watch from the sofa.</p>
+        <div class="other-links" style="margin-top: 40px">
+          <link-card href="/videos/free-up-iphone-videos.html" label="Guide" heading="Free up your iPhone" description="Move videos to your Mac, safely"></link-card>
+          <link-card href="/videos/move-videos-out-of-apps.html" label="Guide" heading="Get videos out of apps" description="From Photos, iMovie and the TV app"></link-card>
+          <link-card href="/videos/rescue-old-tapes.html" label="Guide" heading="Rescue old tapes" description="MiniDV and VHS into files"></link-card>
+          <link-card href="/videos/preparing-your-files.html" label="Guide" heading="Prepare your files" description="Get a folder of videos ready"></link-card>
+          <link-card href="/videos/watch-your-own-films.html" label="Guide" heading="Watch your own films" description="On your iPhone, without a subscription"></link-card>
+          <link-card href="/videos/vs-apple-tv.html" label="Comparison" heading="Raza Videos vs the TV app" description="Where each one fits"></link-card>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="section-inner">
+        <div class="section-label">Pricing</div>
+        <h2 class="section-title">What it costs.</h2>
+        <div class="price-card">
+          <div class="price-amount">Free</div>
+          <div class="price-label">No account, no subscription</div>
+          <p class="price-note">Free. If that ever changes, it will be a one-time purchase, never a subscription. Requires macOS 26 and iOS 26 or later.</p>
+        </div>
+      </div>
+    </section>
+
+    <raza-footer></raza-footer>
+  </body>
+</html>

@@ -103,6 +103,8 @@ body {
     max-width: 720px;
     margin: 0 auto;
     display: grid;
+    /* Without this the column grows to fit a wide child and pushes the page sideways on a phone. */
+    grid-template-columns: minmax(0, 1fr);
     gap: 48px;
 }
 
@@ -204,18 +206,20 @@ hr { border: none; border-top: 1px solid var(--border); }
     gap: 8px;
 }
 
+/* The marker is positioned, not a column: a grid or flex row would split a sentence at every link or bold word. */
 .protected-list li {
     font-size: 15px;
     color: var(--text-secondary);
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 10px;
-    align-items: start;
+    display: block;
+    position: relative;
+    padding-left: 27px;
     line-height: 1.5;
 }
 
 .protected-list li::before {
     content: '🔒';
+    position: absolute;
+    left: 0;
     font-size: 13px;
     margin-top: 2px;
 }
@@ -312,15 +316,16 @@ section { padding: 96px 24px; }
 .check-list li {
     font-size: 15px;
     color: var(--text-secondary);
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 10px;
-    align-items: start;
+    display: block;
+    position: relative;
+    padding-left: 23px;
     line-height: 1.5;
 }
 
 .check-list li::before {
     content: '✓';
+    position: absolute;
+    left: 0;
     color: var(--blue);
     font-weight: 700;
     margin-top: 1px;
@@ -399,3 +404,8 @@ section { padding: 96px 24px; }
 
 /* Long identifiers (API names, metadata field names) wrap instead of widening the page on phones. */
 code { overflow-wrap: anywhere; }
+
+/* Air between a paragraph and the list or table it introduces. */
+.desc + ul,
+.desc + ol,
+.desc + table { margin-top: 16px; }

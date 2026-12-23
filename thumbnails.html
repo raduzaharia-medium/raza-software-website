@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#001428" />
     <meta
       name="description"
-      content="How Raza Photos and Raza Songs make thumbnails: small JPEG copies built from your originals, what the cache limit means, how many photos fit, and why clearing it is always safe."
+      content="How Raza Photos, Raza Songs and Raza Videos make thumbnails: small JPEG copies built from your originals, what the cache limit means, how many photos fit, and why clearing it is always safe."
     />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Raza Software" />
@@ -15,14 +15,14 @@
     <meta property="og:title" content="How Thumbnails Are Made and Cached — Raza Software" />
     <meta
       property="og:description"
-      content="How Raza Photos and Raza Songs make thumbnails: small JPEG copies built from your originals, what the cache limit means, how many photos fit, and why clearing it is always safe."
+      content="How Raza Photos, Raza Songs and Raza Videos make thumbnails: small JPEG copies built from your originals, what the cache limit means, how many photos fit, and why clearing it is always safe."
     />
     <meta property="og:image" content="https://razasoftware.eu/assets/photos/all-devices.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="How Thumbnails Are Made and Cached — Raza Software" />
     <meta
       name="twitter:description"
-      content="How Raza Photos and Raza Songs make thumbnails: small JPEG copies built from your originals, what the cache limit means, how many photos fit, and why clearing it is always safe."
+      content="How Raza Photos, Raza Songs and Raza Videos make thumbnails: small JPEG copies built from your originals, what the cache limit means, how many photos fit, and why clearing it is always safe."
     />
     <meta name="twitter:image" content="https://razasoftware.eu/assets/photos/all-devices.webp" />
 
@@ -52,12 +52,12 @@
     <script src="/components/platform-screenshot.js" defer></script>
   </head>
   <body>
-    <raza-nav app="shared"></raza-nav>
+    <raza-nav></raza-nav>
 
     <hero-section
       eyebrow="Thumbnails"
       heading="How thumbnails are made, and what the cache limit means"
-      description="Every grid of photos or album covers is made of small copies built from your originals. This page explains how they are made, where they live, and what the cache limit in Settings does."
+      description="Every grid of photos, album covers or videos is made of small copies built from your originals. This page explains how they are made, where they live, and what the cache limit in Settings does."
     ></hero-section>
 
     <div class="content">
@@ -65,7 +65,7 @@
         <div style="margin-bottom: 40px">
           <callout-box variant="blue" heading="In short">
             <p>
-              Raza Photos and Raza Songs build a small JPEG copy of each photo or cover the first time it appears on screen, and keep it so the grid is fast the next time. The limit
+              Raza Photos, Raza Songs and Raza Videos build a small JPEG copy of each photo, cover or video frame the first time it appears on screen, and keep it so the grid is fast the next time. The limit
               in Settings decides how many of those copies are kept ready. Making them only reads your originals, and the cache can be cleared at any time.
             </p>
           </callout-box>
@@ -77,7 +77,7 @@
             network busy, so each item gets a small stand-in that is cheap to load.
           </p>
           <p>
-            Making that stand-in only reads the original. Nothing is written to your photo or song files, and the thumbnail is not used when you open the full photo.
+            Making that stand-in only reads the original. Nothing is written to your photo, song or video files, and the thumbnail is not used when you open the full photo.
           </p>
         </info-card>
 
@@ -284,7 +284,7 @@
             it over your home network, and the iPhone keeps its own copy in its own cache folder. The next view comes from the phone, with no round trip.
           </p>
           <p>
-            The phone has its own cache limit, with the same four choices, set in the iOS Settings app under Raza Photos or Raza Songs, and its own Clear option. Clearing the phone's cache doesn't touch
+            The phone has its own cache limit, with the same four choices, set in the iOS Settings app under Raza Photos, Raza Songs or Raza Videos, and its own Clear option. Clearing the phone's cache doesn't touch
             the Mac's, and the other way around.
           </p>
         </div>
@@ -294,8 +294,8 @@
         <div class="section">
           <h2>Nothing is added to your library folders</h2>
           <p>
-            The cache lives inside each app's own storage on your Mac, not next to your photos or songs. Some apps can add files of their own to the folders they index, such as artwork, metadata files or
-            thumbnail folders, and those then travel with every copy and backup of your library. Raza Photos and Raza Songs don't create any folders in yours.
+            The cache lives inside each app's own storage on your Mac, not next to your photos, songs or videos. Some apps can add files of their own to the folders they index, such as artwork, metadata files or
+            thumbnail folders, and those then travel with every copy and backup of your library. Raza Photos, Raza Songs and Raza Videos don't create any folders in yours.
           </p>
           <p>
             Two things are written into your library folders, and both are things you asked for: metadata you choose to save into a file, and photos you send from your iPhone into the folder you

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#001428" />
+    <meta name="description" content="How playback works in Raza Videos: your videos stream from your Mac to your iPhone and iPad." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Raza Videos" />
+    <meta property="og:url" content="https://razasoftware.eu/videos/playing.html" />
+    <link rel="canonical" href="https://razasoftware.eu/videos/playing.html" />
+    <meta property="og:title" content="Playing Videos — Raza Videos" />
+    <meta property="og:description" content="How playback works in Raza Videos: your videos stream from your Mac to your iPhone and iPad." />
+    <meta property="og:image" content="https://razasoftware.eu/assets/videos/icon_web.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Playing Videos — Raza Videos" />
+    <meta name="twitter:description" content="How playback works in Raza Videos: your videos stream from your Mac to your iPhone and iPad." />
+    <meta name="twitter:image" content="https://razasoftware.eu/assets/videos/icon_web.png" />
+
+    <title>Playing Videos — Raza Videos</title>
+
+    <link rel="icon" type="image/png" href="/assets/videos/icon_web.png" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/components/nav.css" />
+    <link rel="stylesheet" href="/components/footer.css" />
+    <link rel="stylesheet" href="/components/showcase-item.css" />
+    <link rel="stylesheet" href="/components/platform-screenshot.css" />
+    <link rel="stylesheet" href="/components/hero-section.css" />
+    <link rel="stylesheet" href="/components/link-card.css" />
+
+    <script src="/components/nav.js" defer></script>
+    <script src="/components/footer.js" defer></script>
+    <script src="/components/showcase-item.js" defer></script>
+    <script src="/components/platform-screenshot.js" defer></script>
+    <script src="/components/hero-section.js" defer></script>
+    <script src="/components/link-card.js" defer></script>
+  </head>
+  <body>
+    <raza-nav></raza-nav>
+
+    <hero-section
+      eyebrow="Playing"
+      heading="Press a tile. Watch."
+      description="The video streams from your Mac. Your phone shows it without keeping a copy."
+    ></hero-section>
+
+    <div class="content-wide">
+      <div class="showcase-section">
+        <showcase-item
+          label="Player"
+          heading="The picture, and very little else."
+          mac="/assets/videos/mac-player.webp"
+          ipad="/assets/videos/ipad-player.webp"
+          iphone="/assets/videos/iphone-player.webp"
+          alt="A video playing in Raza Videos with a seek bar and pause button"
+        >
+          <p>
+            Press a tile and the video fills the screen, streamed from your Mac. There's nothing to download first and no copy left filling up your phone.
+          </p>
+          <p>
+            The controls are a seek bar, the title, and play and pause. Tap the picture and they fade away, along with the rest of the screen's clutter. Tap again when you want them back.
+          </p>
+          <ul>
+            <li>Edge to edge on iPhone, iPad and Mac</li>
+            <li>Drag the seek bar to jump anywhere</li>
+            <li>The show's name sits under the episode title</li>
+            <li>The screen stays awake while a video plays</li>
+            <li>On Mac, Space pauses and Escape closes</li>
+          </ul>
+        </showcase-item>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="content-body">
+        <div class="section">
+          <h2>The player</h2>
+          <p class="desc">The picture fills the screen, with a seek bar, the title, and play and pause. Tap to hide the controls. On Mac, Space pauses and Escape closes.</p>
+        </div>
+
+        <div class="section">
+          <h2>What it doesn't do yet</h2>
+          <p class="desc">No queue, no watched marks and no resume. Closing a video forgets your place.</p>
+        </div>
+
+        <div class="section">
+          <h2>Your Mac has to be on</h2>
+          <p class="desc">It holds the only copy the other devices play, so it needs to be awake and on the network.</p>
+        </div>
+
+        <div class="other-links">
+          <link-card href="/videos/index.html" label="Raza Videos" heading="Overview" description="Back to the Raza Videos page"></link-card>
+          <link-card href="/videos/formats.html" label="Formats" heading="Supported formats" description="What plays, and what doesn't"></link-card>
+        </div>
+      </div>
+    </div>
+
+    <raza-footer></raza-footer>
+  </body>
+</html>

@@ -4,17 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#001428" />
-    <meta name="description" content="Release notes for every version of Raza Songs (formerly Raza Music), from 1.0 to 3.6: remote access, playlists, gapless playback, AirPlay, and fixes." />
+    <meta name="description" content="Every Raza Songs release (formerly Raza Music), up to 4.3: playlist reordering, M3U import, remote access, gapless playback, AirPlay and more." />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Raza Songs" />
     <meta property="og:url" content="https://razasoftware.eu/music/whats-new.html" />
     <link rel="canonical" href="https://razasoftware.eu/music/whats-new.html" />
     <meta property="og:title" content="What&#x27;s New in Raza Songs: Release Notes" />
-    <meta property="og:description" content="Release notes for every version of Raza Songs (formerly Raza Music), from 1.0 to 3.6: remote access, playlists, gapless playback, AirPlay, and fixes." />
+    <meta property="og:description" content="Every Raza Songs release (formerly Raza Music), up to 4.3: playlist reordering, M3U import, remote access, gapless playback, AirPlay and more." />
     <meta property="og:image" content="https://razasoftware.eu/assets/music/icon_web.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="What&#x27;s New in Raza Songs: Release Notes" />
-    <meta name="twitter:description" content="Release notes for every version of Raza Songs (formerly Raza Music), from 1.0 to 3.6: remote access, playlists, gapless playback, AirPlay, and fixes." />
+    <meta name="twitter:description" content="Every Raza Songs release (formerly Raza Music), up to 4.3: playlist reordering, M3U import, remote access, gapless playback, AirPlay and more." />
     <meta name="twitter:image" content="https://razasoftware.eu/assets/music/icon_web.png" />
 
     <script type="application/ld+json">
@@ -22,7 +22,7 @@
   "@context": "https://schema.org",
   "@type": "WebPage",
   "headline": "What's New in Raza Songs: Release Notes",
-  "description": "Release notes for every version of Raza Songs (formerly Raza Music), from 1.0 to 3.6: remote access, playlists, gapless playback, AirPlay, and fixes.",
+  "description": "Every Raza Songs release (formerly Raza Music), up to 4.3: playlist reordering, M3U import, remote access, gapless playback, AirPlay and more.",
   "image": "https://razasoftware.eu/assets/music/icon_web.png",
   "datePublished": "2026-10-08",
   "dateModified": "2026-10-08",
@@ -61,27 +61,28 @@
     <script src="/components/hero-section.js" defer></script>
   </head>
   <body>
-    <raza-nav app="music"></raza-nav>
+    <raza-nav></raza-nav>
 
     <hero-section
       eyebrow="What&#x27;s new"
       heading="What&#x27;s new in Raza Songs."
-      description="The current version is 3.6. Every release since 1.0 is below, with the big moments first."
+      description="The current version is 4.3. Every release since 1.0 is below, with the big moments first."
     ></hero-section>
 
     <div class="content">
       <div class="content-body">
         <div class="section">
           <p class="desc">
-            Written in plain language. We list fixes as plainly as features, including the ones that took more than one attempt. Release dates are in the <a href="https://apps.apple.com/ro/app/raza-songs/id6771887252" style="color: var(--blue); text-decoration: none; font-weight: 500">App Store version history</a>. Raza Songs was called Raza Music until version 2.1.
+            Every release makes Raza Songs a better home for your music. Release dates are in the <a href="https://apps.apple.com/ro/app/raza-songs/id6771887252" style="color: var(--blue); text-decoration: none; font-weight: 500">App Store version history</a>. Raza Songs was called Raza Music until version 2.1.
           </p>
         </div>
 
         <div class="section">
           <h2>Milestones</h2>
           <ul class="milestones">
-            <li><strong>3.0</strong> Remote access with Tailscale, optional and off by default, plus playlist import and export · <a href="#v3-0" style="color: var(--blue); text-decoration: none; font-weight: 500">Release notes</a> · <a href="/remote-access.html" style="color: var(--blue); text-decoration: none; font-weight: 500">Learn more</a></li>
+            <li><strong>4.0</strong> Playlist reordering · <a href="#v4-0" style="color: var(--blue); text-decoration: none; font-weight: 500">Release notes</a></li>
             <li><strong>3.1</strong> Face ID app lock to keep your library private · <a href="#v3-1" style="color: var(--blue); text-decoration: none; font-weight: 500">Release notes</a> · <a href="/security.html" style="color: var(--blue); text-decoration: none; font-weight: 500">Learn more</a></li>
+            <li><strong>3.0</strong> Remote access with Tailscale, optional and off by default, plus playlist import and export · <a href="#v3-0" style="color: var(--blue); text-decoration: none; font-weight: 500">Release notes</a> · <a href="/remote-access.html" style="color: var(--blue); text-decoration: none; font-weight: 500">Learn more</a></li>
             <li><strong>2.1</strong> Renamed from Raza Music to Raza Songs · <a href="#v2-1" style="color: var(--blue); text-decoration: none; font-weight: 500">Release notes</a></li>
             <li><strong>2.0</strong> AirPlay support · <a href="#v2-0" style="color: var(--blue); text-decoration: none; font-weight: 500">Release notes</a> · <a href="/music/playing.html" style="color: var(--blue); text-decoration: none; font-weight: 500">Learn more</a></li>
             <li><strong>1.4</strong> Playlists · <a href="#v1-4" style="color: var(--blue); text-decoration: none; font-weight: 500">Release notes</a> · <a href="/music/browse.html" style="color: var(--blue); text-decoration: none; font-weight: 500">Learn more</a></li>
@@ -92,63 +93,123 @@
         <hr />
 
         <div class="section">
+          <h2>Version 4</h2>
+          <div class="release" id="v4-3">
+            <h3>4.3</h3>
+            <ul>
+              <li>We made artists simpler: each song has one, and changing it takes a moment.</li>
+              <li>Your tags matter, so we put real work into saving them, lyrics and artwork included.</li>
+            </ul>
+          </div>
+          <div class="release" id="v4-2">
+            <h3>4.2</h3>
+            <ul>
+              <li>You spend hours getting a music library just right. We went back over saving, to look after that work better.</li>
+            </ul>
+          </div>
+          <div class="release" id="v4-1">
+            <h3>4.1</h3>
+            <ul>
+              <li>A quiet one for Raza Songs. Our work this time went into Raza Photos, and your music is right where you left it.</li>
+            </ul>
+          </div>
+          <div class="release" id="v4-0">
+            <h3>4.0</h3>
+            <ul>
+              <li><strong>A playlist is only right when the order is right.</strong> Now you can move your songs around until it flows.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section">
           <h2>Version 3</h2>
+          <div class="release" id="v3-13">
+            <h3>3.13</h3>
+            <ul>
+              <li>We smoothed some rough edges around importing and saving.</li>
+            </ul>
+          </div>
+          <div class="release" id="v3-12">
+            <h3>3.12</h3>
+            <ul>
+              <li>Bringing playlists over is now more dependable.</li>
+              <li>Got more than one Mac? We made browsing across them feel much more at home, and scrolling is smoother too.</li>
+            </ul>
+          </div>
+          <div class="release" id="v3-11">
+            <h3>3.11</h3>
+            <ul>
+              <li><strong>Few things are as annoying as a song stopping halfway.</strong> We worked hard so the music keeps going when the connection stumbles.</li>
+            </ul>
+          </div>
+          <div class="release" id="v3-10">
+            <h3>3.10</h3>
+            <ul>
+              <li><strong>Can't decide what to play?</strong> Now you can shuffle everything from the welcome screen and let your library surprise you.</li>
+              <li>You can also bring along the M3U playlists you made elsewhere.</li>
+            </ul>
+          </div>
+          <div class="release" id="v3-9">
+            <h3>3.9</h3>
+            <ul>
+              <li>We gave Now Playing another round of care, so it's nicer to sit with while the album plays.</li>
+            </ul>
+          </div>
+          <div class="release" id="v3-8">
+            <h3>3.8</h3>
+            <ul>
+              <li><strong>Libraries gather loose ends over the years.</strong> Now yours can check itself for missing files and help you clear them up.</li>
+              <li>The mini player and queue got nicer to use as well.</li>
+            </ul>
+          </div>
+          <div class="release" id="v3-7">
+            <h3>3.7</h3>
+            <ul>
+              <li>Moved or deleted a file in Finder? Your library now notices and tidies up after itself.</li>
+            </ul>
+          </div>
           <div class="release" id="v3-6">
             <h3>3.6</h3>
             <ul>
-              <li>Shuffle now mixes your whole library, not just the part already on screen, and doesn't bring back songs you just heard.</li>
-              <li>The mini player and playback buttons are easier to tap on iPhone.</li>
-              <li>If you use remote access, Settings now reminds you to keep your Mac awake, with a shortcut to Energy settings.</li>
+              <li><strong>Shuffle should feel like a surprise.</strong> Now it draws on your whole library and skips what you just heard.</li>
             </ul>
           </div>
           <div class="release" id="v3-5">
             <h3>3.5</h3>
             <ul>
-              <li>Pressing Previous now restarts the current song first, the way most players do.</li>
-              <li>Saving your changes no longer stops when a song has been deleted from your Mac's folders. You get a short summary instead.</li>
-              <li>Fixed lists jumping around after you changed a song's details.</li>
-              <li>A tidier Now Playing screen, with no leftover selection behind it.</li>
-              <li>Clearer messages when the app asks for access to your folders.</li>
+              <li>Want to hear that one again? Press Previous and the song starts over, just as you'd expect.</li>
             </ul>
           </div>
           <div class="release" id="v3-4">
             <h3>3.4</h3>
             <ul>
-              <li>Reconnects reliably when you return to the app from the background.</li>
-              <li>Smoother, steadier connections between your devices.</li>
-              <li>Tidier sidebar spacing.</li>
+              <li>You put your phone down, you pick it up again, and your music should simply be there. We spent this release making sure it comes back.</li>
             </ul>
           </div>
           <div class="release" id="v3-3">
             <h3>3.3</h3>
             <ul>
-              <li>Album art upscaling is now a setting.</li>
-              <li>Fixed a flickering connections list.</li>
-              <li>Switching between connections is more dependable.</li>
+              <li>Old album covers can look a bit soft on a big screen. Now you can switch on upscaling and sharpen them up.</li>
             </ul>
           </div>
           <div class="release" id="v3-2">
             <h3>3.2</h3>
             <ul>
-              <li>Better integration with the system's Now Playing controls.</li>
-              <li>Deleted items now go to the Trash instead of being removed permanently.</li>
-              <li>Stability and import fixes.</li>
+              <li>Your music now sits more naturally in your device's own playback controls.</li>
+              <li>Changed your mind after deleting something? It now waits in the Trash for you.</li>
             </ul>
           </div>
           <div class="release" id="v3-1">
             <h3>3.1</h3>
             <ul>
-              <li><strong>Face ID app lock</strong> keeps your library private.</li>
-              <li>Fixed duplicate artists, genres, languages and other entries that differed only by upper or lower case.</li>
+              <li><strong>Your library, for your eyes only.</strong> Turn on Face ID and it stays closed until it sees you.</li>
             </ul>
           </div>
           <div class="release" id="v3-0">
             <h3>3.0</h3>
             <ul>
-              <li><strong>Remote access with Tailscale:</strong> reach your music library away from home with "Share over Tailscale". It is optional, and off by default.</li>
-              <li>Playlist import and export.</li>
-              <li>Faster, more reliable connections to your library.</li>
-              <li>Better translations.</li>
+              <li><strong>Your music no longer stops at the front door.</strong> With Tailscale you can listen from anywhere you are. It's entirely your choice, and off until you switch it on.</li>
+              <li>Now you can take playlists with you, too, with import and export.</li>
             </ul>
           </div>
         </div>
@@ -160,17 +221,14 @@
           <div class="release" id="v2-1">
             <h3>2.1</h3>
             <ul>
-              <li>Raza Music is now <strong>Raza Songs.</strong></li>
-              <li>Better translations.</li>
+              <li>Raza Music grew up and got a new name: Raza Songs.</li>
             </ul>
           </div>
           <div class="release" id="v2-0">
             <h3>2.0</h3>
             <ul>
-              <li><strong>AirPlay support.</strong></li>
-              <li>Renaming an album, artist, genre, language or playlist now merges it with an existing one of the same name.</li>
-              <li>A notice appears when you reach the selection limit.</li>
-              <li>Localization fixes.</li>
+              <li><strong>Now your music can fill the room.</strong> Send it to your speakers or TV with AirPlay.</li>
+              <li>Ended up with the same artist twice? Give them the same name and they become one.</li>
             </ul>
           </div>
         </div>
@@ -182,94 +240,63 @@
           <div class="release" id="v1-9">
             <h3>1.9</h3>
             <ul>
-              <li>Fixed search leaving out songs when filtering, and daily highlights not refreshing.</li>
-              <li>Fixed the sidebar not switching to the queue on Mac, and a missing sidebar on launch.</li>
-              <li>Small polish to the Playing overlay.</li>
+              <li>Search and the daily picks now keep up with you better.</li>
             </ul>
           </div>
           <div class="release" id="v1-8">
             <h3>1.8</h3>
             <ul>
-              <li>Fixed navigation, queue search and song search.</li>
-              <li>Faster, more reliable updates between your devices.</li>
+              <li>We spent this one on getting around: moving, searching and queueing all behave better.</li>
             </ul>
           </div>
           <div class="release" id="v1-7">
             <h3>1.7</h3>
             <ul>
-              <li>Songs can now have a language.</li>
-              <li>Better sorting everywhere.</li>
-              <li>Album of the Day now plays from track 1.</li>
-              <li>Fixed adding a highlighted artist or album to the queue adding only one song.</li>
-              <li>Fixed duplicate songs in the daily selection.</li>
+              <li><strong>Now you can browse by language,</strong> for the days you want to sing along.</li>
+              <li>And Album of the Day starts where an album should, at the first track.</li>
             </ul>
           </div>
           <div class="release" id="v1-6">
             <h3>1.6</h3>
             <ul>
-              <li>Song filtering, plus library health filters.</li>
-              <li>Filter by year added.</li>
-              <li>Search within the sidebar filters.</li>
-              <li>Translations.</li>
+              <li>As a library grows, finding things matters more. Now you can filter and search your way to any song.</li>
             </ul>
           </div>
           <div class="release" id="v1-5">
             <h3>1.5</h3>
             <ul>
-              <li>Fixed music stopping shortly after the app goes to the background.</li>
-              <li>Fixed missing artwork and playback failures for highlights served by another device.</li>
+              <li>Lock your phone, put it in your pocket, and the music plays on.</li>
             </ul>
           </div>
           <div class="release" id="v1-4">
             <h3>1.4</h3>
             <ul>
-              <li><strong>Playlists:</strong> create, rename, reorder and delete, kept up to date across your devices.</li>
-              <li>Albums are sorted by disc and track number.</li>
-              <li>New icons for missing artwork.</li>
-              <li>The daily selection grows from 10 to 20 songs.</li>
-              <li>Translations and layout fixes.</li>
+              <li><strong>Now you can make playlists,</strong> and find them on every device in the house.</li>
             </ul>
           </div>
           <div class="release" id="v1-3">
             <h3>1.3</h3>
             <ul>
-              <li><strong>Gapless playback.</strong></li>
-              <li>Better handling when playback is interrupted in the background.</li>
-              <li>Improved shuffle and queue.</li>
-              <li>Album art in song lists.</li>
-              <li>Better M4A support.</li>
+              <li><strong>Some albums were never meant to pause between songs.</strong> With gapless playback, they don't.</li>
             </ul>
           </div>
           <div class="release" id="v1-2">
             <h3>1.2</h3>
             <ul>
-              <li>A custom sidebar with drag and drop and selection.</li>
-              <li>Faster, smoother lists and grids on iPhone, iPad and Mac.</li>
-              <li>Collapsible sections, with selected items shown first.</li>
-              <li>Improved daily highlights.</li>
-              <li>The current song now pauses cleanly before the next one starts.</li>
+              <li>Now you can drag your music around a sidebar made for it.</li>
             </ul>
           </div>
           <div class="release" id="v1-1">
             <h3>1.1</h3>
             <ul>
-              <li>Shuffle and repeat modes.</li>
-              <li>The app opens on the Playing tab with daily highlights and a collapsed queue.</li>
-              <li>Redesigned Now Playing, now a tab on iPhone, iPad and Mac.</li>
-              <li>Edit album, artist, artwork and year, and delete from your library and disk.</li>
-              <li>Better selection mode, filtering and grid.</li>
-              <li>Faster, more flexible connections between devices.</li>
-              <li>The Mac app no longer launches at login by default.</li>
+              <li><strong>Now Playing became a place to stay a while,</strong> with shuffle, repeat and a fresh set of picks every day.</li>
+              <li>Spotted a wrong album or cover? Fix it right from your phone.</li>
             </ul>
           </div>
           <div class="release" id="v1-0">
             <h3>1.0</h3>
             <ul>
-              <li>First release: import your music and browse it in a grid.</li>
-              <li>Edit artist, genre, album and release year.</li>
-              <li>A mini player and a full Now Playing screen with a seek bar, designed for iPhone, iPad and Mac.</li>
-              <li>Album art comes from your own library.</li>
-              <li>Selection mode and filtering.</li>
+              <li><strong>This is where it started:</strong> the music on your Mac, on every device at home.</li>
             </ul>
           </div>
         </div>

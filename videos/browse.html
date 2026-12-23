@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#001428" />
+    <meta name="description" content="Grid and list views, collections and seasons, filters and search in Raza Videos." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Raza Videos" />
+    <meta property="og:url" content="https://razasoftware.eu/videos/browse.html" />
+    <link rel="canonical" href="https://razasoftware.eu/videos/browse.html" />
+    <meta property="og:title" content="Browsing Your Video Library — Raza Videos" />
+    <meta property="og:description" content="Grid and list views, collections and seasons, filters and search in Raza Videos." />
+    <meta property="og:image" content="https://razasoftware.eu/assets/videos/icon_web.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Browsing Your Video Library — Raza Videos" />
+    <meta name="twitter:description" content="Grid and list views, collections and seasons, filters and search in Raza Videos." />
+    <meta name="twitter:image" content="https://razasoftware.eu/assets/videos/icon_web.png" />
+
+    <title>Browsing Your Video Library — Raza Videos</title>
+
+    <link rel="icon" type="image/png" href="/assets/videos/icon_web.png" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/components/nav.css" />
+    <link rel="stylesheet" href="/components/footer.css" />
+    <link rel="stylesheet" href="/components/showcase-item.css" />
+    <link rel="stylesheet" href="/components/platform-screenshot.css" />
+    <link rel="stylesheet" href="/components/hero-section.css" />
+    <link rel="stylesheet" href="/components/link-card.css" />
+
+    <script src="/components/nav.js" defer></script>
+    <script src="/components/footer.js" defer></script>
+    <script src="/components/showcase-item.js" defer></script>
+    <script src="/components/platform-screenshot.js" defer></script>
+    <script src="/components/hero-section.js" defer></script>
+    <script src="/components/link-card.js" defer></script>
+  </head>
+  <body>
+    <raza-nav></raza-nav>
+
+    <hero-section
+      eyebrow="Browsing"
+      heading="One tile per film. One tile per show."
+      description="A grid of covers or a compact list, in alphabetical order."
+    ></hero-section>
+
+    <div class="content-wide">
+      <div class="showcase-section">
+        <showcase-item
+          label="Grid view"
+          heading="Your shelf, at a glance."
+          mac="/assets/videos/mac-grid.webp"
+          ipad="/assets/videos/ipad-grid.webp"
+          iphone="/assets/videos/iphone-grid.webp"
+          alt="Raza Videos grid of films and collections"
+        >
+          <p>
+            Open the app and your shelf is there: every film and every show as a cover, in alphabetical order. A whole series takes up one tile, so ten seasons never push your films out of sight. Open it and you're among its seasons; step back and you're exactly where you left off.
+          </p>
+          <p>
+            On Mac and iPad, the sidebar narrows the shelf by type, release year or the year you added something, and every active filter shows as a chip.
+          </p>
+          <ul>
+            <li>One tile per film, one tile per collection</li>
+            <li>Movies, series, programs and others, one click apart</li>
+            <li>Search by title or collection name</li>
+            <li>Three columns on iPhone, so covers stay big enough to recognize</li>
+            <li>Press a film to start watching</li>
+          </ul>
+        </showcase-item>
+
+        <showcase-item
+          reverse
+          label="List view"
+          heading="Or one title per row."
+          mac="/assets/videos/mac-list.webp"
+          ipad="/assets/videos/ipad-list.webp"
+          iphone="/assets/videos/iphone-list.webp"
+          alt="Raza Videos list of films and collections"
+        >
+          <p>
+            Sometimes you know the name and you want to find it fast. The list puts one title on each row, with a small picture, its place in a series or its release year, and how long it runs.
+          </p>
+          <p>
+            It's the same library with the same filters and search, so switch back and forth as your mood changes.
+          </p>
+          <ul>
+            <li>Scan titles quickly, in alphabetical order</li>
+            <li>See the running time before you press play</li>
+            <li>Collections and seasons open from their rows</li>
+            <li>Select several rows to edit them together</li>
+            <li>Tabs on iPhone, a toolbar switch on Mac and iPad</li>
+          </ul>
+        </showcase-item>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="content-body">
+        <div class="section">
+          <h2>Collections and seasons</h2>
+          <p class="desc">Select several videos and group them into a collection. Inside it, group episodes into seasons. Pick any episode as the cover.</p>
+        </div>
+
+        <div class="section">
+          <h2>Filter and search</h2>
+          <p class="desc">Filter by type (movies, TV shows, programs, others), release year or year added. Search matches titles and collection names.</p>
+        </div>
+
+        <div class="other-links">
+          <link-card href="/videos/index.html" label="Raza Videos" heading="Overview" description="Back to the Raza Videos page"></link-card>
+          <link-card href="/videos/playing.html" label="Playing" heading="Watch" description="The player, on every device"></link-card>
+        </div>
+      </div>
+    </div>
+
+    <raza-footer></raza-footer>
+  </body>
+</html>

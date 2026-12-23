@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#001428" />
+    <meta name="description" content="The titles, shows, seasons and dates Raza Videos reads from MP4, M4V and MOV files, and which value wins." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Raza Videos" />
+    <meta property="og:url" content="https://razasoftware.eu/videos/metadata-read.html" />
+    <link rel="canonical" href="https://razasoftware.eu/videos/metadata-read.html" />
+    <meta property="og:title" content="What Raza Videos Reads From Your Files" />
+    <meta property="og:description" content="The titles, shows, seasons and dates Raza Videos reads from MP4, M4V and MOV files, and which value wins." />
+    <meta property="og:image" content="https://razasoftware.eu/assets/videos/icon_web.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="What Raza Videos Reads From Your Files" />
+    <meta name="twitter:description" content="The titles, shows, seasons and dates Raza Videos reads from MP4, M4V and MOV files, and which value wins." />
+    <meta name="twitter:image" content="https://razasoftware.eu/assets/videos/icon_web.png" />
+
+    <title>What Raza Videos Reads From Your Files</title>
+
+    <link rel="icon" type="image/png" href="/assets/videos/icon_web.png" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/components/nav.css" />
+    <link rel="stylesheet" href="/components/footer.css" />
+    <link rel="stylesheet" href="/components/hero-section.css" />
+    <link rel="stylesheet" href="/components/link-card.css" />
+    <link rel="stylesheet" href="/components/callout-box.css" />
+    <link rel="stylesheet" href="/components/info-card.css" />
+    <link rel="stylesheet" href="/components/info-card-grid.css" />
+    <link rel="stylesheet" href="/components/priority-table.css" />
+
+    <script src="/components/nav.js" defer></script>
+    <script src="/components/footer.js" defer></script>
+    <script src="/components/hero-section.js" defer></script>
+    <script src="/components/link-card.js" defer></script>
+    <script src="/components/callout-box.js" defer></script>
+    <script src="/components/info-card.js" defer></script>
+    <script src="/components/info-card-grid.js" defer></script>
+  </head>
+  <body>
+    <raza-nav></raza-nav>
+
+    <hero-section
+      eyebrow="Metadata"
+      heading="Your files already know a lot."
+      description="A video file can carry its own title, show, season and date. Raza Videos reads them on import, so the work someone already did isn't lost."
+    ></hero-section>
+
+    <div class="content">
+      <div class="content-body">
+        <div style="margin-bottom: 40px">
+          <callout-box variant="blue" heading="In short">
+            <p>Raza Videos reads what is inside the file first: its XMP packet, then the QuickTime or iTunes tags. An XMP sidecar next to the file is used only to fill what is left.</p>
+          </callout-box>
+        </div>
+
+        <div class="section">
+          <h2>Where it looks, in order</h2>
+          <p class="desc">For each detail, the first value found wins.</p>
+          <table class="priority-table">
+            <thead><tr><th>Order</th><th>Source</th><th>What it is</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1</strong></td><td>XMP inside the file</td><td>What Raza Videos writes into MP4 and M4V, read the same way as a photo's</td></tr>
+              <tr><td><strong>2</strong></td><td>The file's own tags</td><td>QuickTime, iTunes and ISO user data</td></tr>
+              <tr><td><strong>3</strong></td><td>The movie header</td><td>For the date only</td></tr>
+              <tr><td><strong>4</strong></td><td>XMP sidecar</td><td>A companion file another tool may have written</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="section">
+          <h2>Shows and seasons from iTunes tags</h2>
+          <p class="desc">Files tagged for the TV app or iTunes carry these, and Raza Videos understands them.</p>
+          <table class="priority-table">
+            <thead><tr><th>Tag</th><th>Becomes</th></tr></thead>
+            <tbody>
+              <tr><td><strong>stik</strong></td><td>Type: movie or series</td></tr>
+              <tr><td><strong>tvsh</strong></td><td>Collection name</td></tr>
+              <tr><td><strong>tvsn</strong></td><td>Season number</td></tr>
+              <tr><td><strong>tves</strong></td><td>Episode number</td></tr>
+              <tr><td><strong>©day</strong></td><td>Release date</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="section">
+          <h2>No type? No problem</h2>
+          <p class="desc">A video with no type the app knows is listed under Others. Select it and set it to a movie, series or program.</p>
+        </div>
+
+        <div class="other-links">
+          <link-card href="/videos/index.html" label="Raza Videos" heading="Overview" description="Everything the app does"></link-card>
+          <link-card href="/videos/metadata-write.html" label="Technical details" heading="How saving works" description="What goes back into your files"></link-card>
+          <link-card href="/videos/preparing-your-files.html" label="Guide" heading="Prepare your files" description="Get a folder of videos ready"></link-card>
+          <link-card href="/videos/collections.html" label="Collections" heading="Shows and seasons" description="A whole series under one tile"></link-card>
+        </div>
+      </div>
+    </div>
+
+    <raza-footer></raza-footer>
+  </body>
+</html>

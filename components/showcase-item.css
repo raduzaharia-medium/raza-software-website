@@ -45,15 +45,16 @@ showcase-item[reverse] > * { direction: ltr; }
 .showcase-body ul li {
   font-size: 15px;
   color: var(--text-secondary);
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 8px;
-  align-items: start;
+  display: block;
+  position: relative;
+  padding-left: 25px;
   line-height: 1.5;
 }
 
 .showcase-body ul li::before {
   content: '→';
+  position: absolute;
+  left: 0;
   color: var(--blue);
   font-weight: 700;
   flex-shrink: 0;
@@ -76,3 +77,5 @@ showcase-item[reverse] > * { direction: ltr; }
 
   showcase-item[reverse] { direction: ltr; }
 }
+
+.showcase-body p + p { margin-top: 12px; }

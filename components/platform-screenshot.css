@@ -6,6 +6,21 @@ platform-screenshot {
     height: 400px;
     object-fit: contain;
     object-position: center;
+    transition: opacity 0.3s ease;
+}
+
+.platform-img.hidden { opacity: 0; }
+
+/* Every picture sits in the same cell, so two can overlap during a switch. */
+.platform-stage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center; /* outside a showcase item the picture is narrower than the stage */
+}
+
+.platform-stage .platform-img {
+    grid-area: 1 / 1;
+    transition: opacity 0.3s ease;
 }
 
 .device-picker {

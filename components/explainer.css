@@ -40,10 +40,8 @@ page-explainer[accent] {
 .section ul li {
     font-size: 15px;
     color: var(--text-secondary);
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 10px;
-    align-items: start;
+    display: block;
+    position: relative;
     line-height: 1.6;
 }
 
@@ -53,3 +51,8 @@ page-explainer[accent] {
     font-weight: 700;
     margin-top: 1px;
 }
+
+/* A section here is a grid with its own gap, which already separates them. */
+.section > .desc + ul,
+.section > .desc + ol,
+.section > .desc + table { margin-top: 0; }

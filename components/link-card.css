@@ -4,6 +4,8 @@ link-card {
 
 .other-links {
     display: grid;
+    /* Fill the column even when centred with auto margins, so the cards wrap on a phone. */
+    width: 100%;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 16px;
     margin-top: 48px;

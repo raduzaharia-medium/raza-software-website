@@ -1,74 +1,27 @@
-const NAV_CONFIGS = {
-  photos: {
-    icon: "/assets/photos/icon_web.png",
-    name: "Raza Photos",
-    home: "/photos/index.html",
-    links: [
-      ["/photos/index.html#features", "Features"],
-      ["/photos/browse.html", "See it in action"],
-      ["/photos/transfer.html", "Transfer"],
-      ["/photos/index.html#metadata", "Metadata"],
-      ["/photos/formats.html", "Formats"],
-      ["/discovery.html", "Discovery"],
-      ["/photos/index.html#pricing", "Pricing"],
-      ["/support.html", "Support"],
-    ],
-    cta: { href: "https://apps.apple.com/ro/app/raza-photos/id6766848491", label: "Download Free" },
-  },
-  music: {
-    icon: "/assets/music/icon_web.png",
-    name: "Raza Songs",
-    home: "/music/index.html",
-    links: [
-      ["/music/index.html#features", "Features"],
-      ["/music/browse.html", "Browsing"],
-      ["/music/playing.html", "Now Playing"],
-      ["/music/editing.html", "Editing"],
-      ["/music/formats.html", "Formats"],
-      ["/discovery.html", "Discovery"],
-      ["/music/index.html#pricing", "Pricing"],
-      ["/support.html", "Support"],
-    ],
-    cta: { href: "https://apps.apple.com/ro/app/raza-songs/id6771887252", label: "Download Free" },
-  },
-  hub: {
-    icon: "/assets/icon_web.svg",
-    name: "Raza Software",
-    home: "/",
-    links: [
-      ["/photos/index.html", "Raza Photos"],
-      ["/music/index.html", "Raza Songs"],
-      ["/support.html", "Support"],
-    ],
-    cta: null,
-  },
-  shared: {
-    icon: "/assets/icon_web.svg",
-    name: "Raza Software",
-    home: "/",
-    links: [
-      ["/photos/index.html", "Raza Photos"],
-      ["/music/index.html", "Raza Songs"],
-      ["/support.html", "Support"],
-      ["/privacy.html", "Privacy"],
-    ],
-    cta: null,
-  },
+// One header on every page: the company and its three apps. Everything else is reached from the pages themselves and the footer.
+// Download goes straight to the App Store from an app's own pages, and to the page listing every app from anywhere else.
+// Raza Videos joins the first group once it is on the App Store.
+const APP_STORE = {
+  "/photos/": "https://apps.apple.com/ro/app/raza-photos/id6766848491",
+  "/music/": "https://apps.apple.com/ro/app/raza-songs/id6771887252",
 };
 
 class RazaNav extends HTMLElement {
   connectedCallback() {
-    const cfg = NAV_CONFIGS[this.getAttribute("app")] || NAV_CONFIGS.hub;
-    const linksHtml = cfg.links.map(([href, label]) => `<li><a href="${href}">${label}</a></li>`).join("");
-    const ctaHtml = cfg.cta ? `<a href="${cfg.cta.href}" class="btn btn-primary">${cfg.cta.label}</a>` : "";
+    const app = Object.keys(APP_STORE).find((folder) => location.pathname.startsWith(folder));
+    const download = app ? APP_STORE[app] : "/download.html";
 
     this.innerHTML = `<nav>
-      <a href="${cfg.home}" class="nav-brand">
-        <img src="${cfg.icon}" alt="${cfg.name} icon" />
-        <span>${cfg.name}</span>
+      <a href="/" class="nav-brand">
+        <img src="/assets/icon_web.svg" alt="Raza Software icon" />
+        <span>Raza Software</span>
       </a>
-      <ul class="nav-links">${linksHtml}</ul>
-      ${ctaHtml}
+      <ul class="nav-links">
+        <li><a href="/photos/index.html">Raza Photos</a></li>
+        <li><a href="/music/index.html">Raza Songs</a></li>
+        <li><a href="/videos/index.html">Raza Videos</a></li>
+      </ul>
+      <a href="${download}" class="btn btn-primary nav-download">Download</a>
     </nav>`;
   }
 }

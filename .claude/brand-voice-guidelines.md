@@ -148,9 +148,12 @@ Voice is constant across all content.
 The apps need macOS 26 and iOS 26 or later, because they use APIs Apple only made available in those versions. Say it near download buttons, explain why once, plainly, and tell people how to check their version. Never leave it for the App Store to reveal.
 
 ## Release notes (What's new pages)
-- **Source and rewrite:** the founder keeps developer notes tied to commit tags. They are never published as written. Each entry is rewritten for users: plain sentences, no internal terms ("peer", "push channel", "identity"), and the same terminology as the rest of the site.
-- **What stays:** real fixes, stated plainly, including repeated attempts ("a first attempt at fixing…", "another fix for…"). That honesty is the brand.
-- **What never appears:** experiments and reverted features, and anything about pairing or trust.
+- **Source and rewrite:** the founder keeps developer notes tied to commit tags. They are never published as written. These pages are selling copy, more commercial than the App Store "What's New" text: lead with what the reader can now do, in plain sentences, with no internal terms ("peer", "push channel", "identity"). Check claims against the app code.
+- **Only real news:** headline the new feature. A fix or tweak to something that already existed is not a feature ("group photos into a burst" when bursts shipped long before).
+- **No mechanics:** say what the reader gets ("safer saving"), not how ("read back and checked", "folder locations are not sent"). If a non-technical reader would ask "why do I care?", cut it or fold it into one broad line.
+- **Tell a story:** full, warm sentences that put the reader in the moment ("Spotted something to fix while you're enjoying a photo? Now you can edit it right there"). A bare label such as "a cleaner, calmer viewer" says nothing. Showing the effort is welcome ("we put real work into saving").
+- **Curate:** keep what a reader would care about. No lists of fixes, no "attempted a fix", no internal work. Claims stay literally true.
+- **What never appears:** experiments, reverted features, and anything about pairing or trust. A feature that has been removed is deleted from every past entry and milestone, as if it never existed.
 - **Obvious features get a line, not a page:** slideshow, metadata inspector and photo rotation exist, but are table stakes in a photo app, so they appear in the notes only.
 - **Maintenance on each release:** add the entry to `photos/whats-new.html` or `music/whats-new.html`, update `softwareVersion` in the app page's structured data, and update the "current version" line in the page's hero. Release dates live in the App Store's version history, not on the site.
 

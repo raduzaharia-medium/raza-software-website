@@ -2,10 +2,6 @@ class RazaFooter extends HTMLElement {
   connectedCallback() {
     this.innerHTML = `<footer>
       <div class="footer-top">
-        <a href="/" class="footer-brand">
-          <img src="/assets/icon_web.svg" alt="Raza Software" />
-          <span>Raza Software</span>
-        </a>
         <div class="footer-nav">
           <div class="footer-group">
             <span class="footer-group-label">Raza Photos</span>
@@ -17,6 +13,8 @@ class RazaFooter extends HTMLElement {
               <li><a href="/photos/burst.html">Burst navigation</a></li>
               <li><a href="/photos/editing.html">Editing</a></li>
               <li><a href="/photos/library-health.html">Library Health</a></li>
+              <li><a href="/photos/face-detection.html">Face detection</a></li>
+              <li><a href="/photos/places.html">Places</a></li>
               <li><a href="/photos/widget.html">Widget</a></li>
               <li><a href="/photos/transfer.html">Transfer</a></li>
               <li><a href="/photos/metadata-read.html">Metadata reading</a></li>
@@ -46,8 +44,29 @@ class RazaFooter extends HTMLElement {
             </ul>
           </div>
           <div class="footer-group">
+            <span class="footer-group-label">Raza Videos</span>
+            <ul>
+              <li><a href="/videos/index.html">Overview</a></li>
+              <li><a href="/videos/browse.html">Browsing</a></li>
+              <li><a href="/videos/formats.html">Supported formats</a></li>
+              <li><a href="/videos/playing.html">Playing</a></li>
+              <li><a href="/videos/editing.html">Editing</a></li>
+              <li><a href="/videos/collections.html">Collections and seasons</a></li>
+              <li><a href="/videos/preparing-your-files.html">Prepare your files</a></li>
+              <li><a href="/videos/library-health.html">Library Health</a></li>
+              <li><a href="/videos/metadata-read.html">Metadata reading</a></li>
+              <li><a href="/videos/metadata-write.html">Metadata writing</a></li>
+              <li><a href="/videos/watch-your-own-films.html">Watch your own films</a></li>
+              <li><a href="/videos/vs-apple-tv.html">Raza Videos vs the TV app</a></li>
+              <li><a href="/videos/free-up-iphone-videos.html">Free up your iPhone</a></li>
+              <li><a href="/videos/move-videos-out-of-apps.html">Get videos out of apps</a></li>
+              <li><a href="/videos/rescue-old-tapes.html">Rescue old tapes</a></li>
+            </ul>
+          </div>
+          <div class="footer-group">
             <span class="footer-group-label">Help &amp; guides</span>
             <ul>
+              <li><a href="/download.html">Download</a></li>
               <li><a href="/getting-started.html">Getting started</a></li>
               <li><a href="/faq.html">FAQ</a></li>
               <li><a href="/iphone-cant-find-mac.html">iPhone can't find your Mac</a></li>
@@ -57,6 +76,7 @@ class RazaFooter extends HTMLElement {
               <li><a href="/not-a-media-server.html">Raza vs a media server</a></li>
               <li><a href="/verify-privacy.html">Verify our privacy claims</a></li>
               <li><a href="/discovery.html">How discovery works</a></li>
+              <li><a href="/thumbnails.html">How thumbnails work</a></li>
               <li><a href="/sharing.html">Library sharing</a></li>
               <li><a href="/remote-access.html">Remote access</a></li>
               <li><a href="/support.html">Support</a></li>

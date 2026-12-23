@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#001428" />
-    <meta name="description" content="Raza Photos and Raza Songs collect nothing, record nothing, and transmit nothing. Your library is only ever shared with your own devices." />
+    <meta name="description" content="Raza Photos, Raza Songs and Raza Videos collect nothing, record nothing, and transmit nothing. Your library is only ever shared with your own devices." />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Raza Software" />
     <meta property="og:url" content="https://razasoftware.eu/privacy.html" />
@@ -12,14 +12,14 @@
     <meta property="og:title" content="Privacy Policy, No Data Collected — Raza Software" />
     <meta
       property="og:description"
-      content="Raza Photos and Raza Songs collect nothing, record nothing, and transmit nothing. Your library is only ever shared with your own devices."
+      content="Raza Photos, Raza Songs and Raza Videos collect nothing, record nothing, and transmit nothing. Your library is only ever shared with your own devices."
     />
     <meta property="og:image" content="https://razasoftware.eu/assets/photos/all-devices.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Privacy Policy, No Data Collected — Raza Software" />
     <meta
       name="twitter:description"
-      content="Raza Photos and Raza Songs collect nothing, record nothing, and transmit nothing. Your library is only ever shared with your own devices."
+      content="Raza Photos, Raza Songs and Raza Videos collect nothing, record nothing, and transmit nothing. Your library is only ever shared with your own devices."
     />
     <meta name="twitter:image" content="https://razasoftware.eu/assets/photos/all-devices.webp" />
 
@@ -48,13 +48,13 @@
   </head>
   <body>
     <!-- Nav -->
-    <raza-nav app="shared"></raza-nav>
+    <raza-nav></raza-nav>
 
     <hero-section
       variant="dark"
       eyebrow="Privacy Policy"
       heading="We collect nothing. We record nothing. We transmit nothing."
-      description="This is not a legal disclaimer softening bad news. It is a description of how Raza Photos and Raza Songs actually work."
+      description="This is not a legal disclaimer softening bad news. It is a description of how Raza Photos, Raza Songs and Raza Videos actually work."
     ></hero-section>
 
     <div class="summary">
@@ -71,14 +71,14 @@
       <div class="content-body">
         <statement-box variant="green" style="--statement-font-size: 19px; --statement-font-weight: 500; --statement-color: var(--text); margin-bottom: 56px">
           <p>
-            Raza Photos and Raza Songs are designed to work entirely within your home network, with no internet connection required. Your photos, your music, your metadata, your
+            Raza Photos, Raza Songs and Raza Videos are designed to work entirely within your home network, with no internet connection required. Your photos, your music, your metadata, your
             browsing habits, and your device information are never seen by us — because they are never sent anywhere.
           </p>
         </statement-box>
 
         <explainer-list variant="negative" heading="What our apps do not do" description="To be as explicit as possible:">
-          <li>Does not connect to any server of ours. Songs talks only to your own devices. In Photos, the only outside requests go to Apple Maps, for map tiles and place-name lookups</li>
-          <li>Does not send your photos or music to any server</li>
+          <li>Does not connect to any server of ours. Raza Songs and Raza Videos talk only to your own devices. In Raza Photos, the only outside requests go to Apple Maps, for map tiles and place-name lookups</li>
+          <li>Does not send your photos, music or videos to any server</li>
           <li>Does not collect analytics or usage data</li>
           <li>Does not send crash reports to us or any third party</li>
           <li>Does not track what you view or listen to, or how often</li>
@@ -91,9 +91,9 @@
 
         <div class="section">
           <h2>What the apps access and why</h2>
-          <p>Raza Photos and Raza Songs need access to certain things on your device to function. Here is exactly what, and why:</p>
+          <p>Raza Photos, Raza Songs and Raza Videos need access to certain things on your device to function. Here is exactly what, and why:</p>
           <detail-list>
-            <detail-item heading="Your photo or music folders (Mac).">You explicitly choose which folders to import. The app reads your files and indexes their metadata. It does not copy, move, or modify your files unless you explicitly trigger a metadata save.</detail-item>
+            <detail-item heading="Your photo, music or video folders (Mac).">You explicitly choose which folders to import. The app reads your files and indexes their metadata. It does not copy, move, or modify your files unless you explicitly trigger a metadata save.</detail-item>
             <detail-item heading="Local network (all devices).">The Mac uses Bonjour to advertise the library on your local network. iOS and iPadOS devices use Bonjour to discover it. At home, all traffic stays within your home Wi-Fi — nothing is routed through any external server. If you turn on optional remote access, your devices connect to each other directly over your own Tailscale network instead.</detail-item>
             <detail-item heading="Maps (Photos only).">The Photos map view and place-name lookups use Apple Maps (MapKit). The map tiles for the area you are looking at are fetched from Apple, and so are the lookups that turn GPS coordinates into city and country names, so those coordinates go to Apple, under Apple's own privacy policy. Your photos and the rest of their metadata are not sent.</detail-item>
             <detail-item heading="On-device processing.">Face detection in Raza Photos runs entirely on the device. No photo or audio file is sent to an external service.</detail-item>
@@ -104,7 +104,7 @@
 
         <page-explainer
           heading="Your library only goes to your own devices"
-          description="When you browse your library on an iPhone or iPad, your photos or music are served directly from the Mac on your local network — the same Wi-Fi your devices share at home. There is no relay server, no cloud intermediary, no proxy. If your Mac is off, or you are not on your home network, there is nothing to connect to, unless you have turned on optional remote access (below). The apps do not route traffic through our infrastructure because we have no infrastructure. If you choose to send a photo to someone with the share sheet in Raza Photos, the original goes to the app you pick; that is your decision, and the app never sends anything on its own."
+          description="When you browse your library on an iPhone or iPad, your photos, music or videos are served directly from the Mac on your local network — the same Wi-Fi your devices share at home. There is no relay server, no cloud intermediary, no proxy. If your Mac is off, or you are not on your home network, there is nothing to connect to, unless you have turned on optional remote access (below). The apps do not route traffic through our infrastructure because we have no infrastructure. If you choose to send a photo to someone with the share sheet in Raza Photos, the original goes to the app you pick; that is your decision, and the app never sends anything on its own."
         ></page-explainer>
 
         <hr />
@@ -118,7 +118,7 @@
 
         <page-explainer
           heading="Metadata"
-          description="When you edit metadata in Raza Photos or Raza Songs — correcting a date, assigning a location, tagging a person, or updating a song's title, artist, or album — those changes are stored in a local database on your Mac. When you choose to save, they are written back into the original files on your Mac using standard formats (XMP, EXIF, and IPTC for photos; embedded tags for music). None of this information is transmitted anywhere. It stays in your files, on your machine."
+          description="When you edit metadata in Raza Photos, Raza Songs or Raza Videos — correcting a date, assigning a location, tagging a person, updating a song's title, artist, or album, or giving a video its title, collection, or release year — those changes are stored in a local database on your Mac. When you choose to save, they are written back into the original files on your Mac using standard formats (XMP, EXIF, and IPTC for photos; embedded tags for music; QuickTime metadata or XMP inside the file for videos). None of this information is transmitted anywhere. It stays in your files, on your machine."
         ></page-explainer>
 
         <hr />
@@ -132,24 +132,24 @@
 
         <page-explainer
           heading="The App Store"
-          description="Raza Photos and Raza Songs are distributed through Apple's App Store. Apple may collect data as part of the download and installation process, subject to Apple's own privacy policy. We have no visibility into or control over what Apple collects. We do not use any App Store analytics features or any other Apple-provided tracking tools."
+          description="Raza Photos, Raza Songs and Raza Videos are distributed through Apple's App Store. Apple may collect data as part of the download and installation process, subject to Apple's own privacy policy. We have no visibility into or control over what Apple collects. We do not use any App Store analytics features or any other Apple-provided tracking tools."
         ></page-explainer>
 
         <hr />
 
         <page-explainer
           heading="Can you verify this?"
-          description="Yes. You can run a network proxy such as Charles Proxy or Little Snitch on your Mac while using Raza Photos or Raza Songs and observe that the apps connect to nothing beyond your own devices: your local network, and your own Tailscale devices if you turned on optional remote access. The one exception is Photos' use of Apple Maps for map tiles and place-name lookups. We encourage this, and our <a href='/verify-privacy.html'>step-by-step verification guide</a> shows how. Both apps also work at home without an internet connection, apart from Raza Photos' map tiles and place-name lookups. Disconnect your router and use them."
+          description="Yes. You can run a network proxy such as Charles Proxy or Little Snitch on your Mac while using Raza Photos, Raza Songs or Raza Videos and observe that the apps connect to nothing beyond your own devices: your local network, and your own Tailscale devices if you turned on optional remote access. The one exception is Photos' use of Apple Maps for map tiles and place-name lookups. We encourage this, and our <a href='/verify-privacy.html'>step-by-step verification guide</a> shows how. All three apps also work at home without an internet connection, apart from Raza Photos' map tiles and place-name lookups. Disconnect your router and use them."
         ></page-explainer>
 
         <hr />
 
         <page-explainer
           heading="Contact"
-          description="If you have any questions about privacy in Raza Photos, reach us at razaphotos@outlook.com. For Raza Songs, reach us at razamusic@outlook.com. Raza Software is the name used by Radu Zaharia, an individual based in the European Union."
+          description="If you have any questions about privacy in Raza Photos, Raza Songs or Raza Videos, reach us at razasoftware@outlook.com. Raza Software is the name used by Radu Zaharia, an individual based in the European Union."
         ></page-explainer>
 
-        <p class="updated">Last updated: October 2026</p>
+        <p class="updated">Last updated: December 2026</p>
       </div>
     </div>
 
